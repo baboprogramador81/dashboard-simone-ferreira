@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>2026 em números · Dra. Simone Ferreira</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#faf6f2; --paper:#ffffff; --ink:#2b2330; --muted:#7a6f7d; --line:#ece3dc;
+    --plum:#6d3b5c; --rose:#c98b8f; --rose-soft:#f3e3e1; --gold:#b8935a; --sage:#7f9c8c;
+    --r:20px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:'Inter',system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+  .serif{font-family:'Cormorant Garamond',Georgia,serif}
+
+  /* HERO */
+  .hero{position:relative;padding:72px 0 64px;overflow:hidden}
+  .hero::before,.hero::after{content:"";position:absolute;border-radius:50%;filter:blur(60px);opacity:.55;z-index:0}
+  .hero::before{width:420px;height:420px;background:var(--rose-soft);top:-120px;right:-80px;animation:float 14s ease-in-out infinite}
+  .hero::after{width:320px;height:320px;background:#efe6d6;bottom:-140px;left:-60px;animation:float 18s ease-in-out infinite reverse}
+  @keyframes float{0%,100%{transform:translate(0,0)}50%{transform:translate(-30px,20px)}}
+  .hero .wrap{position:relative;z-index:1}
+  .tag{display:inline-flex;align-items:center;gap:8px;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--plum);background:#fff;border:1px solid var(--line);padding:6px 14px;border-radius:100px}
+  .tag i{width:7px;height:7px;border-radius:50%;background:var(--rose);display:inline-block;animation:pulse 2.4s ease infinite}
+  @keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.35;transform:scale(.7)}}
+  h1{font-family:'Cormorant Garamond',serif;font-weight:500;font-size:clamp(38px,6vw,66px);line-height:1.05;margin:22px 0 16px;letter-spacing:-.01em}
+  h1 em{color:var(--plum);font-style:italic}
+  .hero p.sub{font-size:18px;color:var(--muted);max-width:620px;font-weight:300}
+  .doc{margin-top:28px;font-size:14px;color:var(--muted)}
+  .doc b{color:var(--ink);font-weight:500}
+
+  /* COUNTERS */
+  .counters{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:16px;margin-top:8px}
+  .ct{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:26px 22px;position:relative;overflow:hidden}
+  .ct::after{content:"";position:absolute;left:0;bottom:0;height:3px;width:0;background:linear-gradient(90deg,var(--rose),var(--plum));transition:width 1.6s cubic-bezier(.2,.7,.2,1) .2s}
+  .ct.in::after{width:100%}
+  .ct .n{font-family:'Cormorant Garamond',serif;font-size:46px;font-weight:600;color:var(--plum);line-height:1;font-variant-numeric:tabular-nums;white-space:nowrap}
+  .ct .l{font-size:14px;color:var(--muted);margin-top:10px}
+  .ct.hl{background:var(--plum);border-color:var(--plum)}
+  .ct.hl .n{color:#fff}.ct.hl .l{color:#ead9e3}
+
+  section{padding:64px 0}
+  .kicker{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--rose);font-weight:600}
+  h2{font-family:'Cormorant Garamond',serif;font-weight:500;font-size:clamp(30px,4vw,44px);line-height:1.1;margin:8px 0 14px}
+  .lede{color:var(--muted);max-width:640px;font-size:16px}
+
+  /* REVEAL */
+  .rv{opacity:0;transform:translateY(28px);transition:opacity .9s ease,transform .9s cubic-bezier(.2,.7,.2,1)}
+  .rv.in{opacity:1;transform:none}
+
+  /* HIGHLIGHTS */
+  .hl-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px;margin-top:30px}
+  .card{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:28px}
+  .card .big{font-family:'Cormorant Garamond',serif;font-size:56px;font-weight:600;color:var(--plum);line-height:1;font-variant-numeric:tabular-nums}
+  .card .big small{font-size:22px;color:var(--muted);font-weight:500}
+  .card h3{font-size:16px;font-weight:600;margin:12px 0 6px}
+  .card p{color:var(--muted);font-size:14.5px}
+
+  /* CHAMPION */
+  .champ{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:28px;align-items:center;background:linear-gradient(135deg,#fff 0%,var(--rose-soft) 100%);border:1px solid var(--line);border-radius:28px;padding:40px;margin-top:30px}
+  .phone{width:200px;height:356px;margin:0 auto;border-radius:30px;background:linear-gradient(160deg,var(--plum),#3f2236);position:relative;box-shadow:0 30px 60px -20px rgba(109,59,92,.45);display:flex;align-items:center;justify-content:center;color:#fff;text-align:center;padding:24px;animation:sway 6s ease-in-out infinite}
+  @keyframes sway{0%,100%{transform:rotate(-2deg) translateY(0)}50%{transform:rotate(2deg) translateY(-8px)}}
+  .phone .play{width:58px;height:58px;border-radius:50%;background:rgba(255,255,255,.18);display:flex;align-items:center;justify-content:center;margin:0 auto 16px;animation:pulse 2.4s ease infinite}
+  .phone .play::before{content:"";border-left:16px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px}
+  .phone .t{font-family:'Cormorant Garamond',serif;font-size:24px;line-height:1.15}
+  .phone .s{font-size:11px;letter-spacing:.14em;text-transform:uppercase;opacity:.75;margin-top:10px}
+  .medal{display:inline-block;background:var(--gold);color:#fff;font-size:12px;letter-spacing:.12em;text-transform:uppercase;padding:5px 12px;border-radius:100px;font-weight:600}
+  .stats3{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:22px}
+  .stats3 div{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px}
+  .stats3 .v{font-family:'Cormorant Garamond',serif;font-size:32px;font-weight:600;color:var(--plum);font-variant-numeric:tabular-nums;white-space:nowrap}
+  .stats3 .k{font-size:12px;color:var(--muted)}
+
+  /* BARS */
+  .bars{margin-top:28px;display:flex;flex-direction:column;gap:14px}
+  .bar{display:grid;grid-template-columns:70px 1fr 120px;gap:14px;align-items:center;font-size:14px}
+  .bar .track{height:16px;background:var(--rose-soft);border-radius:100px;overflow:hidden}
+  .bar .fill{height:100%;width:0;border-radius:100px;background:linear-gradient(90deg,var(--rose),var(--plum));transition:width 1.4s cubic-bezier(.2,.7,.2,1)}
+  .bar .fill.best{background:linear-gradient(90deg,var(--gold),#d7b27a)}
+  .bar .v{color:var(--muted);font-variant-numeric:tabular-nums}
+  .bar .v b{color:var(--ink);font-weight:600}
+
+  /* MONTH CHART */
+  .months{display:flex;align-items:flex-end;gap:10px;height:260px;margin-top:34px;padding-bottom:28px;border-bottom:1px solid var(--line);position:relative}
+  .m{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%;position:relative}
+  .m .col{width:100%;max-width:46px;height:0;border-radius:10px 10px 4px 4px;background:linear-gradient(180deg,var(--rose),var(--plum));transition:height 1.3s cubic-bezier(.2,.7,.2,1)}
+  .m.top .col{background:linear-gradient(180deg,#d7b27a,var(--gold))}
+  .m .nv{font-size:13px;font-weight:600;color:var(--plum);margin-bottom:6px;opacity:0;transition:opacity .6s ease 1s}
+  .months.in .m .nv{opacity:1}
+  .m .lb{position:absolute;bottom:-24px;font-size:12px;color:var(--muted);text-transform:uppercase;letter-spacing:.06em}
+  .m.zero .nv{color:var(--muted);font-weight:400}
+
+  /* SPLIT */
+  .split{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:28px}
+  .donut{width:180px;height:180px;margin:0 auto 14px;display:block}
+  .donut circle{fill:none;stroke-width:22}
+  .donut .bg{stroke:var(--rose-soft)}
+  .donut .fg{stroke:var(--plum);stroke-linecap:round;transition:stroke-dashoffset 1.6s cubic-bezier(.2,.7,.2,1);transform:rotate(-90deg);transform-origin:50% 50%}
+  .center{text-align:center}
+
+  .next{background:var(--plum);color:#fff;border-radius:28px;padding:48px 40px}
+  .next h2{color:#fff}.next p{color:#ead9e3;max-width:700px}
+  .next ul{list-style:none;margin-top:22px;display:grid;gap:12px}
+  .next li{padding-left:28px;position:relative;color:#fff}
+  .next li::before{content:"";position:absolute;left:0;top:9px;width:14px;height:2px;background:var(--rose)}
+
+  footer{padding:40px 0 60px;font-size:12.5px;color:var(--muted);line-height:1.6}
+  footer b{color:var(--ink);font-weight:500}
+
+  @media (max-width:760px){
+    .champ{grid-template-columns:minmax(0,1fr);padding:22px}
+    .split{grid-template-columns:1fr}
+    .bar{grid-template-columns:56px 1fr 96px}
+    .months{gap:5px}
+    .m .lb{font-size:10px}
+    .m .nv{font-size:11px}
+    .stats3{grid-template-columns:1fr 1fr}
+    .stats3 .v{font-size:26px}
+  }
+  @media (prefers-reduced-motion: reduce){
+    *{animation:none!important;transition:none!important}
+    .rv{opacity:1;transform:none}
+  }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <span class="tag"><i></i>Retrospectiva de campanhas · 2026</span>
+    <h1>Um ano levando <em>informação e acolhimento</em> a quem precisava ouvir</h1>
+    <p class="sub">Como as campanhas no Instagram e no Facebook aproximaram mulheres de Franca e região do cuidado íntimo e da avaliação com a Dra. Simone.</p>
+    <p class="doc"><b>Dra. Simone de Oliveira Ferreira</b> · Ginecologia · CRM 133438-SP · Franca/SP</p>
+
+    <div class="counters" style="margin-top:40px">
+      <div class="ct hl rv"><div class="n" data-count="576">0</div><div class="l">conversas iniciadas no WhatsApp a partir dos anúncios</div></div>
+      <div class="ct rv"><div class="n" data-count="81478">0</div><div class="l">pessoas alcançadas na região</div></div>
+      <div class="ct rv"><div class="n" data-count="260536">0</div><div class="l">vezes em que os conteúdos apareceram</div></div>
+      <div class="ct rv"><div class="n" data-count="29761">0</div><div class="l">vídeos educativos assistidos até o fim ou por 15 segundos</div></div>
+    </div>
+  </div>
+</header>
+
+<section>
+  <div class="wrap">
+    <div class="rv">
+      <span class="kicker">Os destaques do ano</span>
+      <h2 class="serif">Quando a mensagem é certa, a conversa acontece</h2>
+      <p class="lede">Três momentos em que as campanhas mostraram a força que têm.</p>
+    </div>
+    <div class="hl-grid">
+      <div class="card rv">
+        <div class="big"><span data-count="151">0</span> <small>conversas</small></div>
+        <h3>Abril foi o mês de maior procura</h3>
+        <p>O mês com mais conversas no WhatsApp em 2026, a R$ 3,13 por conversa.</p>
+      </div>
+      <div class="card rv">
+        <div class="big"><span data-count="112">0</span> <small>conversas</small></div>
+        <h3>Agosto: a campanha mais clicada</h3>
+        <p>A campanha de agendamentos de agosto teve <b>8,48%</b> de cliques sobre as exibições, mais de 2,5 vezes a média do ano (3,19%).</p>
+      </div>
+      <div class="card rv">
+        <div class="big">R$ <span data-count="6.46" data-dec="2">0</span></div>
+        <h3>Custo médio por conversa em 2026</h3>
+        <p>Considerando todo o investimento do ano em anúncios e todas as conversas iniciadas pelo WhatsApp.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="rv">
+      <span class="kicker">O conteúdo campeão</span>
+      <h2 class="serif">Falar de incontinência com acolhimento funcionou</h2>
+      <p class="lede">Nos últimos 30 dias, um único vídeo respondeu pela grande maioria das conversas iniciadas.</p>
+    </div>
+    <div class="champ rv">
+      <div>
+        <span class="medal">Criativo campeão</span>
+        <h3 class="serif" style="font-size:30px;font-weight:500;margin:14px 0 8px">Reel "Incontinência" · campanha de conversas</h3>
+        <p style="color:var(--muted)">Um vídeo curto e educativo sobre o escape de urina, um assunto comum que muitas mulheres não falam. A resposta mostrou que o público queria essa conversa.</p>
+        <div class="stats3">
+          <div><div class="v"><span data-count="31">0</span> de 34</div><div class="k">conversas dos últimos 30 dias</div></div>
+          <div><div class="v">R$ <span data-count="8.40" data-dec="2">0</span></div><div class="k">por conversa</div></div>
+          <div><div class="v"><span data-count="6059">0</span></div><div class="k">pessoas alcançadas</div></div>
+        </div>
+      </div>
+      <div><div class="phone"><div><div class="play"></div><div class="t">Escapar urina ao rir é comum, mas não é normal</div><div class="s">Reel educativo</div></div></div></div>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="rv">
+      <span class="kicker">Quem respondeu</span>
+      <h2 class="serif">As mulheres de 35 a 64 anos foram as que mais conversaram</h2>
+      <p class="lede">Conversas iniciadas na campanha de WhatsApp nos últimos 30 dias, por faixa de idade. A faixa de 35 a 44 teve a conversa com menor custo (R$ 4,33); de 45 a 64 veio o maior volume.</p>
+    </div>
+    <div class="bars rv" id="ages">
+      <div class="bar"><span>25–34</span><div class="track"><div class="fill" data-w="1"></div></div><span class="v"><b>1</b> conversa</span></div>
+      <div class="bar"><span>35–44</span><div class="track"><div class="fill best" data-w="9"></div></div><span class="v"><b>9</b> conversas</span></div>
+      <div class="bar"><span>45–54</span><div class="track"><div class="fill" data-w="10"></div></div><span class="v"><b>10</b> conversas</span></div>
+      <div class="bar"><span>55–64</span><div class="track"><div class="fill" data-w="8"></div></div><span class="v"><b>8</b> conversas</span></div>
+      <div class="bar"><span>65+</span><div class="track"><div class="fill" data-w="5"></div></div><span class="v"><b>5</b> conversas</span></div>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="rv">
+      <span class="kicker">Mês a mês</span>
+      <h2 class="serif">A trajetória das conversas em 2026</h2>
+      <p class="lede">Conversas iniciadas no WhatsApp a partir dos anúncios em cada mês. Em setembro e outubro as campanhas ficaram praticamente pausadas. *Dezembro até o dia 15.</p>
+    </div>
+    <div class="months rv" id="months"></div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="rv">
+      <span class="kicker">Onde ela está</span>
+      <h2 class="serif">Presença equilibrada no Instagram e no Facebook</h2>
+      <p class="lede">Nos últimos 30 dias, as conversas da campanha de WhatsApp vieram quase meio a meio das duas redes, e os vídeos educativos seguiram alcançando novas pessoas.</p>
+    </div>
+    <div class="split">
+      <div class="card center rv">
+        <svg class="donut" viewBox="0 0 180 180" role="img" aria-label="17 conversas pelo Instagram e 16 pelo Facebook">
+          <circle class="bg" cx="90" cy="90" r="70"/>
+          <circle class="fg" cx="90" cy="90" r="70" data-frac="0.515"/>
+          <text x="90" y="86" text-anchor="middle" font-family="Cormorant Garamond, serif" font-size="34" font-weight="600" fill="#6d3b5c">17 · 16</text>
+          <text x="90" y="110" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" fill="#7a6f7d">Instagram · Facebook</text>
+        </svg>
+        <h3>Conversas por rede</h3>
+        <p>17 vieram do Instagram e 16 do Facebook: as duas redes trazem pacientes em potencial.</p>
+      </div>
+      <div class="card center rv">
+        <div class="big" style="margin:34px 0 18px"><span data-count="11650">0</span></div>
+        <h3>Vídeos educativos assistidos em 30 dias</h3>
+        <p>Assistidos até o fim ou por pelo menos 15 segundos, por <b><span data-count="38542">0</span></b> pessoas alcançadas. É a base de mulheres que já conhecem a Dra. e o seu trabalho.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="next rv">
+      <span class="kicker" style="color:#f0c9cc">Para 2027</span>
+      <h2 class="serif">Do interesse à avaliação</h2>
+      <p>O público já mostrou que quer conversar sobre saúde íntima. O próximo passo é transformar mais dessas conversas em avaliações médicas e acompanhar cada uma de perto.</p>
+      <ul>
+        <li>Mais verba onde as conversas acontecem e o conteúdo campeão como referência.</li>
+        <li>Foco nas mulheres de 35 a 64 anos de Franca e região.</li>
+        <li>Registro de cada conversa na planilha da recepção, para enxergar quantas viram avaliação.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <p><b>Fonte:</b> Gerenciador de Anúncios da Meta, conta da Dra. Simone Ferreira, de 1º de janeiro a 15 de dezembro de 2026; destaques de "últimos 30 dias" de 15/11 a 14/12/2026. "Conversa" é uma conversa iniciada no WhatsApp a partir de um anúncio; ela não equivale a uma consulta agendada. "Pessoas alcançadas" conta cada pessoa uma vez no período.</p>
+    <p style="margin-top:10px">Conteúdo informativo sobre o desempenho de campanhas. Não divulga preços nem resultados de tratamentos. Dra. Simone de Oliveira Ferreira · CRM 133438-SP · Franca/SP.</p>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var months = [['jan',92],['fev',20],['mar',42],['abr',151],['mai',29],['jun',66],['jul',29],['ago',112],['set',0],['out',0],['nov',22],['dez',13]];
+  var max = 151, box = document.getElementById('months');
+  months.forEach(function(m){
+    var d = document.createElement('div');
+    d.className = 'm' + (m[1] === max ? ' top' : '') + (m[1] === 0 ? ' zero' : '');
+    var nv = document.createElement('div'); nv.className = 'nv'; nv.textContent = m[1] === 0 ? '–' : m[1];
+    var col = document.createElement('div'); col.className = 'col'; col.dataset.h = (m[1] / max * 100).toFixed(1);
+    var lb = document.createElement('div'); lb.className = 'lb'; lb.textContent = m[0] + (m[0] === 'dez' ? '*' : '');
+    d.appendChild(nv); d.appendChild(col); d.appendChild(lb); box.appendChild(d);
+  });
+
+  var fmt = function(v, dec){ return v.toLocaleString('pt-BR', {minimumFractionDigits: dec, maximumFractionDigits: dec}); };
+  function count(el){
+    var to = parseFloat(el.dataset.count), dec = parseInt(el.dataset.dec || '0', 10);
+    if (reduce) { el.textContent = fmt(to, dec); return; }
+    var t0 = null, dur = 1800;
+    function step(t){ if(!t0) t0 = t; var p = Math.min((t - t0) / dur, 1); var e = 1 - Math.pow(1 - p, 3); el.textContent = fmt(to * e, dec); if (p < 1) requestAnimationFrame(step); else el.textContent = fmt(to, dec); }
+    requestAnimationFrame(step);
+  }
+  function play(el){
+    el.classList.add('in');
+    el.querySelectorAll('[data-count]').forEach(function(c){ if(!c.dataset.done){ c.dataset.done = 1; count(c); } });
+    if (el.matches('[data-count]') && !el.dataset.done) { el.dataset.done = 1; count(el); }
+    el.querySelectorAll('.fill').forEach(function(f){ f.style.width = (parseFloat(f.dataset.w) / 10 * 100) + '%'; });
+    el.querySelectorAll('.col').forEach(function(c){ c.style.height = c.dataset.h + '%'; });
+    el.querySelectorAll('.donut .fg').forEach(function(c){ var L = 2 * Math.PI * 70; c.style.strokeDashoffset = L * (1 - parseFloat(c.dataset.frac)); });
+  }
+  document.querySelectorAll('.donut .fg').forEach(function(c){ var L = 2 * Math.PI * 70; c.style.strokeDasharray = L; c.style.strokeDashoffset = L; });
+  var els = document.querySelectorAll('.rv, .ct');
+  if (!('IntersectionObserver' in window)) { els.forEach(play); return; }
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(en){ if (en.isIntersecting) { play(en.target); io.unobserve(en.target); } });
+  }, {threshold: 0.2});
+  els.forEach(function(el){ io.observe(el); });
+})();
+</script>
+</body>
+</html>
